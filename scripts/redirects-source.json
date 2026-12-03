@@ -75,6 +75,11 @@
   "permanent": true
  },
  {
+  "source": "/menu/",
+  "destination": "https://tools.oiyo.net/ko/menu-roulette/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=menu-roulette",
+  "permanent": true
+ },
+ {
   "source": "/name",
   "destination": "https://tools.oiyo.net/ko/baby-name-generator/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=baby-name-generator",
   "permanent": true
@@ -951,12 +956,17 @@
  },
  {
   "source": "/:locale/color-recognition-test",
-  "destination": "https://oiyo.net/:locale/tests?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests",
+  "destination": "https://oiyo.net/:locale/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test",
+  "permanent": true
+ },
+ {
+  "source": "/:locale/color-recognition-test/",
+  "destination": "https://oiyo.net/:locale/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test",
   "permanent": true
  },
  {
   "source": "/:locale/color-recognition-test/:path*",
-  "destination": "https://oiyo.net/:locale/tests?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests",
+  "destination": "https://oiyo.net/:locale/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test",
   "permanent": true
  },
  {
@@ -2408,6 +2418,16 @@
  },
  {
   "source": "/:locale/monitor",
+  "destination": "https://tools.oiyo.net/:locale/dead-pixel-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=monitor",
+  "permanent": true
+ },
+ {
+  "source": "/monitor/",
+  "destination": "https://tools.oiyo.net/ko/dead-pixel-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=monitor",
+  "permanent": true
+ },
+ {
+  "source": "/:locale/monitor/",
   "destination": "https://tools.oiyo.net/:locale/dead-pixel-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=monitor",
   "permanent": true
  },

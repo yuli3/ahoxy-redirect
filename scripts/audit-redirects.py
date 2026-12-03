@@ -117,6 +117,36 @@ CRITICAL_REDIRECTS = [
         "trailingSlash": True,
     },
     {
+        # 2026-12-03: Cloudflare served 404 for these slash variants of working entries.
+        "routeId": "critical.ahoxy.root.menu-slash",
+        "source": "/menu/",
+        "target": "https://tools.oiyo.net/ko/menu-roulette",
+        "campaign": "menu-roulette",
+        "trailingSlash": True,
+    },
+    {
+        "routeId": "critical.ahoxy.root.monitor-slash",
+        "source": "/monitor/",
+        "target": "https://tools.oiyo.net/ko/dead-pixel-test",
+        "campaign": "monitor",
+        "trailingSlash": True,
+    },
+    {
+        "routeId": "critical.ahoxy.locale.monitor-slash",
+        "source": "/:locale/monitor/",
+        "target": "https://tools.oiyo.net/{locale}/dead-pixel-test",
+        "campaign": "monitor",
+        "trailingSlash": True,
+    },
+    {
+        # 2026-12-03: The old Japanese search landing must open the test directly.
+        "routeId": "critical.ahoxy.locale.color-recognition-test-slash",
+        "source": "/:locale/color-recognition-test/",
+        "target": "https://oiyo.net/{locale}/color-recognition-test",
+        "campaign": "color-recognition-test",
+        "trailingSlash": True,
+    },
+    {
         "routeId": "critical.ahoxy.root.name",
         "source": "/name",
         "target": "https://tools.oiyo.net/ko/baby-name-generator",
