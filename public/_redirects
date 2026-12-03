@@ -8,6 +8,7 @@
 /kbd2 https://game.oiyo.net/ko/aim-trainer/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=game-keyboard-reaction-test 301
 /typing-test https://oiyo.net/en/typing-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=typing-test 301
 /menu https://tools.oiyo.net/ko/menu-roulette/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=menu-roulette 301
+/menu/ https://tools.oiyo.net/ko/menu-roulette/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=menu-roulette 301
 /name https://tools.oiyo.net/ko/baby-name-generator/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=baby-name-generator 301
 /emoji https://tools.oiyo.net/ko/emoji-picker/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=emoji-picker 301
 /worldclock https://tools.oiyo.net/ko/world-clock/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=world-clock 301
@@ -543,10 +544,14 @@
 /en/chess https://game.oiyo.net/ko/chess/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=chess-strategy-depth-thinking 301
 /ja/chess https://game.oiyo.net/ko/chess/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=chess-strategy-depth-thinking 301
 /es/chess https://game.oiyo.net/ko/chess/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=chess-strategy-depth-thinking 301
-/ko/color-recognition-test https://oiyo.net/ko/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests 301
-/en/color-recognition-test https://oiyo.net/en/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests 301
-/ja/color-recognition-test https://oiyo.net/ja/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests 301
-/es/color-recognition-test https://oiyo.net/es/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests 301
+/ko/color-recognition-test https://oiyo.net/ko/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test 301
+/en/color-recognition-test https://oiyo.net/en/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test 301
+/ja/color-recognition-test https://oiyo.net/ja/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test 301
+/es/color-recognition-test https://oiyo.net/es/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test 301
+/ko/color-recognition-test/ https://oiyo.net/ko/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test 301
+/en/color-recognition-test/ https://oiyo.net/en/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test 301
+/ja/color-recognition-test/ https://oiyo.net/ja/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test 301
+/es/color-recognition-test/ https://oiyo.net/es/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test 301
 /ko/domino https://game.oiyo.net/ko/dominoes/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=dominoes-connectivity-strategy 301
 /en/domino https://game.oiyo.net/ko/dominoes/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=dominoes-connectivity-strategy 301
 /ja/domino https://game.oiyo.net/ko/dominoes/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=dominoes-connectivity-strategy 301
@@ -1265,6 +1270,11 @@
 /en/monitor https://tools.oiyo.net/en/dead-pixel-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=monitor 301
 /ja/monitor https://tools.oiyo.net/ja/dead-pixel-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=monitor 301
 /es/monitor https://tools.oiyo.net/es/dead-pixel-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=monitor 301
+/monitor/ https://tools.oiyo.net/ko/dead-pixel-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=monitor 301
+/ko/monitor/ https://tools.oiyo.net/ko/dead-pixel-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=monitor 301
+/en/monitor/ https://tools.oiyo.net/en/dead-pixel-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=monitor 301
+/ja/monitor/ https://tools.oiyo.net/ja/dead-pixel-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=monitor 301
+/es/monitor/ https://tools.oiyo.net/es/dead-pixel-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=monitor 301
 /ko/mouse https://tools.oiyo.net/ko/mouse-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=mouse 301
 /en/mouse https://tools.oiyo.net/en/mouse-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=mouse 301
 /ja/mouse https://tools.oiyo.net/ja/mouse-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=mouse 301
@@ -1367,7 +1377,6 @@
 /metronome https://tools.oiyo.net/ko/metronome/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=metronome 301
 /ko/year/2009 https://blog.oiyo.net/ko/year/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=year 301
 /ko/tools/pension-tax-calculator https://tools.oiyo.net/ko/pension-tax-calculator/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=pension-tax 301
-/ja/color-recognition-test/ https://oiyo.net/ja/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests 301
 /pokedex https://blog.oiyo.net/ko/tools/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=games 301
 /ko/perfume-test/finder https://oiyo.net/ko/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests 301
 /en/hearts/game https://game.oiyo.net/en/hearts-game/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=hearts 301
@@ -1519,7 +1528,6 @@
 /minifier https://blog.oiyo.net/ko/tools/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tool-developer-utilities 301
 /salary-calculator https://tools.oiyo.net/ko/salary-calculator/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=salary-calculator-complete-guide 301
 /ko/morse-code/ https://oiyo.net/ko/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=domain-migration 301
-/en/color-recognition-test/ https://oiyo.net/en/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests 301
 /ko/blog/car-taxko/ https://oiyo.net/ko/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=domain-migration 301
 /ko/insightquest/test https://oiyo.net/ko/mbti/test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=mbti-test 301
 /digital-balance https://oiyo.net/ko/digital-balance-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=digital-balance-test 301
@@ -1707,7 +1715,7 @@
 /en/mindclear/ https://oiyo.net/en/thinking-patterns-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=thinking-patterns-test 301
 /en/blog/coffee-personality/ https://oiyo.net/en/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=domain-migration 301
 /en/decision-lens/test https://oiyo.net/en/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests 301
-/ko/color-recognition-test/test https://oiyo.net/ko/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests 301
+/ko/color-recognition-test/test https://oiyo.net/ko/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test 301
 /ko/year/1990 https://blog.oiyo.net/ko/year/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=year 301
 /sequence-memory-test https://oiyo.net/ko/color-memory-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-memory-test 301
 /en/blog/color-aura/ https://oiyo.net/en/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=domain-migration 301
@@ -1751,7 +1759,7 @@
 /ko/express-match/expressions/exp245 https://oiyo.net/ko/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=express-match 301
 /ko/year/2006 https://blog.oiyo.net/ko/year/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=year 301
 /self-esteem-compass https://oiyo.net/ko/self-esteem/test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=self-esteem-test 301
-/color-recognition-test https://oiyo.net/ko/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tests 301
+/color-recognition-test https://oiyo.net/ko/color-recognition-test/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=color-recognition-test 301
 /en/tools/timezone-visualizer/ https://oiyo.net/en/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=domain-migration 301
 /en/express-match/expressions/exp213 https://oiyo.net/en/tests/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=express-match 301
 /en/css-unit-converter/ https://blog.oiyo.net/ko/tools/?utm_source=ahoxy&utm_medium=redirect&utm_campaign=tool-developer-utilities 301
